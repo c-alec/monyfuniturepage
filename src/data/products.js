@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: 1,
+    name: 'Cloud Bean Sofa',
+    price: '$799',
+    image: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1200&q=80',
+    description: 'A soft and playful modular sofa for cozy movie nights.',
+    materials: ['Velvet', 'Linen', 'Leather'],
+    colors: ['Sky Blue', 'Mango Yellow', 'Forest Green'],
+  },
+  {
+    id: 2,
+    name: 'Rocket Study Desk',
+    price: '$459',
+    image: 'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80',
+    description: 'Space-saving desk with rounded corners and hidden storage.',
+    materials: ['Oak', 'Walnut', 'Bamboo'],
+    colors: ['Natural', 'Espresso', 'White'],
+  },
+  {
+    id: 3,
+    name: 'Pop Chair',
+    price: '$229',
+    image: 'https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=1200&q=80',
+    description: 'A colorful accent chair made to brighten any corner.',
+    materials: ['Cotton', 'Bouclé', 'Leatherette'],
+    colors: ['Bubblegum Pink', 'Ocean Teal', 'Charcoal'],
+  },
+  {
+    id: 4,
+    name: 'Puzzle Coffee Table',
+    price: '$349',
+    image: 'https://images.unsplash.com/photo-1533090368676-1fd25485db88?auto=format&fit=crop&w=1200&q=80',
+    description: 'Interlocking table pieces that can be arranged your way.',
+    materials: ['Maple', 'Ash', 'Recycled Wood'],
+    colors: ['Honey', 'Matte Black', 'Cream'],
+  },
+];
